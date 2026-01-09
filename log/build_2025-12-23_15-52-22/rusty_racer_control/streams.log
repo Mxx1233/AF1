@@ -1,0 +1,102 @@
+[0.064s] Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/AF/src/rusty_racer_control -DCMAKE_INSTALL_PREFIX=/root/AF/install/rusty_racer_control
+[0.260s] -- The C compiler identification is GNU 11.4.0
+[0.385s] -- The CXX compiler identification is GNU 11.4.0
+[0.419s] -- Detecting C compiler ABI info
+[0.749s] -- Detecting C compiler ABI info - done
+[0.771s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.772s] -- Detecting C compile features
+[0.773s] -- Detecting C compile features - done
+[0.786s] -- Detecting CXX compiler ABI info
+[1.020s] -- Detecting CXX compiler ABI info - done
+[1.048s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.050s] -- Detecting CXX compile features
+[1.051s] -- Detecting CXX compile features - done
+[1.070s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.291s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.562s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.716s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.740s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.769s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.805s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.858s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.013s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.024s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[2.250s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[2.303s] -- Found FastRTPS: /opt/ros/humble/include  
+[2.388s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.432s] -- Looking for pthread.h
+[2.634s] -- Looking for pthread.h - found
+[2.636s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.839s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.841s] -- Found Threads: TRUE  
+[3.033s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[3.064s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.109s] -- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)
+[3.146s] -- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[3.206s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[3.208s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.209s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.632s] -- Found rusty_racer_interfaces: 0.0.1 (/root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake)
+[3.715s] -- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)
+[3.732s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.750s] -- Found ament_lint_common: 0.12.14 (/opt/ros/humble/share/ament_lint_common/cmake)
+[3.971s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.014s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.048s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.049s] -- Configured cppcheck include dirs: /root/AF/src/rusty_racer_control/include;$<BUILD_INTERFACE:/root/AF/src/rusty_racer_control/include>
+[4.050s] -- Configured cppcheck exclude dirs and/or files: 
+[4.073s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[4.073s] -- Configured cpplint exclude dirs and/or files: 
+[4.079s] -- Added test 'flake8' to check Python code syntax and style conventions
+[4.089s] -- Added test 'lint_cmake' to check CMake code style
+[4.098s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[4.134s] -- Added test 'uncrustify' to check C / C++ code style
+[4.135s] -- Configured uncrustify additional arguments: 
+[4.142s] -- Added test 'xmllint' to check XML markup files
+[4.166s] -- Configuring done
+[4.379s] -- Generating done
+[4.443s] -- Build files have been written to: /root/AF/build/rusty_racer_control
+[4.458s] Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/AF/src/rusty_racer_control -DCMAKE_INSTALL_PREFIX=/root/AF/install/rusty_racer_control
+[4.463s] Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+[4.719s] [ 25%] [32mBuilding CXX object CMakeFiles/control_node.dir/src/control_node.cpp.o[0m
+[4.720s] [ 37%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[4.721s] [ 37%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[6.207s] [ 50%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[6.310s] [ 50%] Built target gtest_main
+[8.981s] [ 62%] [32m[1mLinking CXX static library libgtest.a[0m
+[9.349s] [ 62%] Built target gtest
+[9.406s] [ 75%] [32mBuilding CXX object CMakeFiles/rusty_racer_control_test.dir/test/test_control_node.cpp.o[0m
+[11.687s] [ 87%] [32m[1mLinking CXX executable rusty_racer_control_test[0m
+[12.407s] [ 87%] Built target rusty_racer_control_test
+[18.817s] [100%] [32m[1mLinking CXX executable control_node[0m
+[20.426s] [100%] Built target control_node
+[20.449s] Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+[20.479s] Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/rusty_racer_control
+[20.496s] -- Install configuration: ""
+[20.498s] -- Installing: /root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node
+[20.656s] -- Set runtime path of "/root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node" to ""
+[20.656s] -- Installing: /root/AF/install/rusty_racer_control/include
+[20.659s] -- Installing: /root/AF/install/rusty_racer_control/include/.DS_Store
+[20.665s] -- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control
+[20.668s] -- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/control_node.h
+[20.672s] -- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/.DS_Store
+[20.679s] -- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/laengsfuehrung_controller.h
+[20.684s] -- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/motor_mapping.h
+[20.689s] -- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/lateral_controller.h
+[20.693s] -- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/common.h
+[20.700s] -- Installing: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/package_run_dependencies/rusty_racer_control
+[20.706s] -- Installing: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/parent_prefix_path/rusty_racer_control
+[20.714s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.sh
+[20.718s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.dsv
+[20.723s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.sh
+[20.729s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.dsv
+[20.735s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.bash
+[20.742s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.sh
+[20.751s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.zsh
+[20.756s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.dsv
+[20.763s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.dsv
+[20.769s] -- Installing: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/packages/rusty_racer_control
+[20.776s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig.cmake
+[20.782s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig-version.cmake
+[20.789s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.xml
+[20.798s] Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/rusty_racer_control

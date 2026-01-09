@@ -1,0 +1,78 @@
+[0.040s] Invoking command in '/root/AF/build/simulation_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/AF/src/simulation_pkg -DCMAKE_INSTALL_PREFIX=/root/AF/install/simulation_pkg
+[0.073s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.347s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.402s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.407s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.418s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.440s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.464s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.521s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.524s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.747s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.843s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.866s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.901s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.084s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.086s] -- Configured cppcheck include dirs: 
+[1.087s] -- Configured cppcheck exclude dirs and/or files: 
+[1.090s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.101s] -- Added test 'lint_cmake' to check CMake code style
+[1.107s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.144s] -- Added test 'uncrustify' to check C / C++ code style
+[1.145s] -- Configured uncrustify additional arguments: 
+[1.149s] -- Added test 'xmllint' to check XML markup files
+[1.162s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.213s] -- Found rusty_racer_interfaces: 0.0.1 (/root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake)
+[1.265s] -- Configuring done
+[1.482s] -- Generating done
+[1.561s] -- Build files have been written to: /root/AF/build/simulation_pkg
+[1.570s] Invoked command in '/root/AF/build/simulation_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/AF/src/simulation_pkg -DCMAKE_INSTALL_PREFIX=/root/AF/install/simulation_pkg
+[1.576s] Invoking command in '/root/AF/build/simulation_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/simulation_pkg -- -j8 -l8
+[1.883s] [ 10%] [32mBuilding CXX object CMakeFiles/fake_uc_bridge.dir/src/fake_uc_bridge.cpp.o[0m
+[1.894s] [ 50%] [32mBuilding CXX object CMakeFiles/vehicle_simulator_node.dir/src/vehicle_simulator_node.cpp.o[0m
+[1.896s] [ 50%] [32mBuilding CXX object CMakeFiles/path_verifier_node.dir/src/path_verifier_node.cpp.o[0m
+[1.897s] [ 50%] [32mBuilding CXX object CMakeFiles/path_generator_node.dir/src/path_generator_node.cpp.o[0m
+[1.898s] [ 50%] [32mBuilding CXX object CMakeFiles/fake_vision_node.dir/src/fake_vision_node.cpp.o[0m
+[11.117s] [ 60%] [32m[1mLinking CXX executable fake_vision_node[0m
+[11.487s] [ 70%] [32m[1mLinking CXX executable path_generator_node[0m
+[12.132s] [ 70%] Built target fake_vision_node
+[12.422s] [ 70%] Built target path_generator_node
+[17.444s] [ 80%] [32m[1mLinking CXX executable path_verifier_node[0m
+[18.361s] [ 90%] [32m[1mLinking CXX executable fake_uc_bridge[0m
+[18.780s] [100%] [32m[1mLinking CXX executable vehicle_simulator_node[0m
+[18.884s] [100%] Built target path_verifier_node
+[19.854s] [100%] Built target fake_uc_bridge
+[20.236s] [100%] Built target vehicle_simulator_node
+[20.261s] Invoked command in '/root/AF/build/simulation_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/simulation_pkg -- -j8 -l8
+[20.282s] Invoking command in '/root/AF/build/simulation_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/simulation_pkg
+[20.298s] -- Install configuration: ""
+[20.300s] -- Installing: /root/AF/install/simulation_pkg/lib/simulation_pkg/fake_uc_bridge
+[20.405s] -- Set runtime path of "/root/AF/install/simulation_pkg/lib/simulation_pkg/fake_uc_bridge" to ""
+[20.405s] -- Installing: /root/AF/install/simulation_pkg/lib/simulation_pkg/fake_vision_node
+[20.439s] -- Set runtime path of "/root/AF/install/simulation_pkg/lib/simulation_pkg/fake_vision_node" to ""
+[20.439s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/launch
+[20.443s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/launch/simulation.launch.py
+[20.450s] -- Installing: /root/AF/install/simulation_pkg/share/ament_index/resource_index/package_run_dependencies/simulation_pkg
+[20.456s] -- Installing: /root/AF/install/simulation_pkg/share/ament_index/resource_index/parent_prefix_path/simulation_pkg
+[20.463s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/ament_prefix_path.sh
+[20.467s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/ament_prefix_path.dsv
+[20.472s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/path.sh
+[20.477s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/path.dsv
+[20.483s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.bash
+[20.487s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.sh
+[20.493s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.zsh
+[20.498s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.dsv
+[20.503s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/package.dsv
+[20.510s] -- Installing: /root/AF/install/simulation_pkg/share/ament_index/resource_index/packages/simulation_pkg
+[20.517s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/cmake/simulation_pkgConfig.cmake
+[20.522s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/cmake/simulation_pkgConfig-version.cmake
+[20.529s] -- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/package.xml
+[20.535s] -- Up-to-date: /root/AF/install/simulation_pkg/lib/simulation_pkg/fake_uc_bridge
+[20.538s] -- Up-to-date: /root/AF/install/simulation_pkg/lib/simulation_pkg/fake_vision_node
+[20.541s] -- Installing: /root/AF/install/simulation_pkg/lib/simulation_pkg/path_generator_node
+[20.577s] -- Set runtime path of "/root/AF/install/simulation_pkg/lib/simulation_pkg/path_generator_node" to ""
+[20.578s] -- Installing: /root/AF/install/simulation_pkg/lib/simulation_pkg/vehicle_simulator_node
+[20.696s] -- Set runtime path of "/root/AF/install/simulation_pkg/lib/simulation_pkg/vehicle_simulator_node" to ""
+[20.697s] -- Installing: /root/AF/install/simulation_pkg/lib/simulation_pkg/path_verifier_node
+[20.798s] -- Set runtime path of "/root/AF/install/simulation_pkg/lib/simulation_pkg/path_verifier_node" to ""
+[20.801s] Invoked command in '/root/AF/build/simulation_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/simulation_pkg

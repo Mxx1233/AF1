@@ -1,0 +1,34 @@
+[35m[1mConsolidate compiler generated dependencies of target control_node[0m
+[ 50%] Built target gtest_main
+[ 50%] Built target gtest
+[ 75%] Built target rusty_racer_control_test
+[ 87%] [32mBuilding CXX object CMakeFiles/control_node.dir/src/control_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable control_node[0m
+[100%] Built target control_node
+-- Install configuration: ""
+-- Installing: /root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node
+-- Set runtime path of "/root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node" to ""
+-- Up-to-date: /root/AF/install/rusty_racer_control/include
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/.DS_Store
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/control_node.h
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/.DS_Store
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/laengsfuehrung_controller.h
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/motor_mapping.h
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/lateral_controller.h
+-- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/common.h
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/package_run_dependencies/rusty_racer_control
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/parent_prefix_path/rusty_racer_control
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.sh
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.dsv
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.sh
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.dsv
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.bash
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.sh
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.zsh
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.dsv
+-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.dsv
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/packages/rusty_racer_control
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig.cmake
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig-version.cmake
+-- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.xml

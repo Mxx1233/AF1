@@ -1,0 +1,33 @@
+[35m[1mConsolidate compiler generated dependencies of target vehicle_simulator_node[0m
+[35m[1mConsolidate compiler generated dependencies of target fake_vision_node[0m
+[ 50%] Built target fake_uc_bridge
+[ 50%] Built target path_verifier_node
+[ 60%] Built target path_generator_node
+[ 70%] [32mBuilding CXX object CMakeFiles/vehicle_simulator_node.dir/src/vehicle_simulator_node.cpp.o[0m
+[ 90%] Built target fake_vision_node
+[100%] [32m[1mLinking CXX executable vehicle_simulator_node[0m
+[100%] Built target vehicle_simulator_node
+-- Install configuration: ""
+-- Up-to-date: /root/AF/install/simulation_pkg/lib/simulation_pkg/fake_uc_bridge
+-- Up-to-date: /root/AF/install/simulation_pkg/lib/simulation_pkg/fake_vision_node
+-- Up-to-date: /root/AF/install/simulation_pkg/lib/simulation_pkg/path_generator_node
+-- Installing: /root/AF/install/simulation_pkg/lib/simulation_pkg/vehicle_simulator_node
+-- Set runtime path of "/root/AF/install/simulation_pkg/lib/simulation_pkg/vehicle_simulator_node" to ""
+-- Up-to-date: /root/AF/install/simulation_pkg/lib/simulation_pkg/path_verifier_node
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/launch
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/launch/simulation.launch.py
+-- Up-to-date: /root/AF/install/simulation_pkg/share/ament_index/resource_index/package_run_dependencies/simulation_pkg
+-- Up-to-date: /root/AF/install/simulation_pkg/share/ament_index/resource_index/parent_prefix_path/simulation_pkg
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/ament_prefix_path.sh
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/path.sh
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/environment/path.dsv
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.bash
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.sh
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.zsh
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/local_setup.dsv
+-- Installing: /root/AF/install/simulation_pkg/share/simulation_pkg/package.dsv
+-- Up-to-date: /root/AF/install/simulation_pkg/share/ament_index/resource_index/packages/simulation_pkg
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/cmake/simulation_pkgConfig.cmake
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/cmake/simulation_pkgConfig-version.cmake
+-- Up-to-date: /root/AF/install/simulation_pkg/share/simulation_pkg/package.xml

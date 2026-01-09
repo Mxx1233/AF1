@@ -1,0 +1,4 @@
+source;share/rusty_racer_interfaces/local_setup.bash
+source;share/rusty_racer_interfaces/local_setup.dsv
+source;share/rusty_racer_interfaces/local_setup.sh
+source;share/rusty_racer_interfaces/local_setup.zsh

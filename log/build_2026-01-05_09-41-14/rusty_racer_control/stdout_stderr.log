@@ -1,0 +1,21 @@
+[35m[1mConsolidate compiler generated dependencies of target control_node[0m
+[ 50%] Built target gtest
+[ 50%] Built target gtest_main
+[ 75%] Built target rusty_racer_control_test
+[ 87%] [32mBuilding CXX object CMakeFiles/control_node.dir/src/control_node.cpp.o[0m
+[01m[K/root/AF/src/rusty_racer_control/src/control_node.cpp:[m[K In constructor ‘[01m[KControlNode::ControlNode()[m[K’:
+[01m[K/root/AF/src/rusty_racer_control/src/control_node.cpp:67:3:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K;[m[K’ before ‘[01m[Klateral_controller_[m[K’
+   67 |   [01;31m[Klateral_controller_[m[K =
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/root/AF/src/rusty_racer_control/src/control_node.cpp:58:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kv_init[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   58 |   const double [01;35m[Kv_init[m[K = 0.5;
+      |                [01;35m[K^~~~~~[m[K
+[01m[K/root/AF/src/rusty_racer_control/src/control_node.cpp:59:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kl[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   59 |   const double [01;35m[Kl[m[K = 0.257;  // Wheelbase [m]
+      |                [01;35m[K^[m[K
+[01m[K/root/AF/src/rusty_racer_control/src/control_node.cpp:60:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kl_h[m[K’ [[01;35m[K-Wunused-variable[m[K]
+   60 |   const double [01;35m[Kl_h[m[K = 0.0;  // Sensor offset [m]
+      |                [01;35m[K^~~[m[K
+gmake[2]: *** [CMakeFiles/control_node.dir/build.make:76: CMakeFiles/control_node.dir/src/control_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:157: CMakeFiles/control_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

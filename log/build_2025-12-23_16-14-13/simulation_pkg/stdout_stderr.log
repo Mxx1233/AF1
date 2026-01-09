@@ -1,0 +1,17 @@
+[35m[1mConsolidate compiler generated dependencies of target path_verifier_node[0m
+[35m[1mConsolidate compiler generated dependencies of target fake_vision_node[0m
+[35m[1mConsolidate compiler generated dependencies of target fake_uc_bridge[0m
+[35m[1mConsolidate compiler generated dependencies of target vehicle_simulator_node[0m
+[35m[1mConsolidate compiler generated dependencies of target path_generator_node[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/fake_vision_node.dir/src/fake_vision_node.cpp.o[0m
+[ 30%] Built target path_verifier_node
+[ 50%] Built target fake_uc_bridge
+[ 80%] Built target vehicle_simulator_node
+[ 90%] Built target path_generator_node
+[01m[K/root/AF/src/simulation_pkg/src/fake_vision_node.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Knav_msgs/msg/path.hpp: No such file or directory
+    2 | #include [01;31m[K<nav_msgs/msg/path.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/fake_vision_node.dir/build.make:76: CMakeFiles/fake_vision_node.dir/src/fake_vision_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:171: CMakeFiles/fake_vision_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

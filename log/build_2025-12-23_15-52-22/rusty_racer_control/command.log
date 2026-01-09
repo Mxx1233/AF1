@@ -1,0 +1,6 @@
+Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/AF/src/rusty_racer_control -DCMAKE_INSTALL_PREFIX=/root/AF/install/rusty_racer_control
+Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /root/AF/src/rusty_racer_control -DCMAKE_INSTALL_PREFIX=/root/AF/install/rusty_racer_control
+Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/rusty_racer_control
+Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/rusty_racer_control

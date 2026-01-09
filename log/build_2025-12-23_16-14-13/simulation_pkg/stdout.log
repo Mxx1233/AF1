@@ -1,0 +1,10 @@
+[35m[1mConsolidate compiler generated dependencies of target path_verifier_node[0m
+[35m[1mConsolidate compiler generated dependencies of target fake_vision_node[0m
+[35m[1mConsolidate compiler generated dependencies of target fake_uc_bridge[0m
+[35m[1mConsolidate compiler generated dependencies of target vehicle_simulator_node[0m
+[35m[1mConsolidate compiler generated dependencies of target path_generator_node[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/fake_vision_node.dir/src/fake_vision_node.cpp.o[0m
+[ 30%] Built target path_verifier_node
+[ 50%] Built target fake_uc_bridge
+[ 80%] Built target vehicle_simulator_node
+[ 90%] Built target path_generator_node

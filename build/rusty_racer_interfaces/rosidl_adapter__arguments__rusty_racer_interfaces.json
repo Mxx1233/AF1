@@ -1,0 +1,7 @@
+{
+  "package_name": "rusty_racer_interfaces",
+  "non_idl_tuples": [
+    "/root/AF/src/rusty_racer_interfaces:msg/LaneDeviation.msg",
+    "/root/AF/src/rusty_racer_interfaces:msg/MotorCommand.msg"
+  ]
+}

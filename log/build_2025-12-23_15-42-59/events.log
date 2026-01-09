@@ -1,0 +1,377 @@
+[0.000000] (-) TimerEvent: {}
+[0.002028] (-) JobUnselected: {'identifier': 'low_level_pkg'}
+[0.002516] (-) JobUnselected: {'identifier': 'psaf_configuration'}
+[0.002752] (-) JobUnselected: {'identifier': 'psaf_firststeps'}
+[0.002912] (-) JobUnselected: {'identifier': 'psaf_launch'}
+[0.003064] (-) JobUnselected: {'identifier': 'rusty_racer_control'}
+[0.004135] (-) JobUnselected: {'identifier': 'simulation_pkg'}
+[0.004266] (rusty_racer_interfaces) JobQueued: {'identifier': 'rusty_racer_interfaces', 'dependencies': OrderedDict()}
+[0.004398] (rusty_racer_interfaces) JobStarted: {'identifier': 'rusty_racer_interfaces'}
+[0.018716] (rusty_racer_interfaces) JobProgress: {'identifier': 'rusty_racer_interfaces', 'progress': 'cmake'}
+[0.024899] (rusty_racer_interfaces) Command: {'cmd': ['/usr/bin/cmake', '/root/AF/src/rusty_racer_interfaces', '-DCMAKE_INSTALL_PREFIX=/root/AF/install/rusty_racer_interfaces'], 'cwd': '/root/AF/build/rusty_racer_interfaces', 'env': OrderedDict([('HOSTNAME', '78e23ee94324'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/AF'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/AF/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/AF/install/simulation_pkg:/opt/ros/humble'), ('PWD', '/root/AF/build/rusty_racer_interfaces'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/AF/install/simulation_pkg:/opt/ros/humble')]), 'shell': False}
+[0.099835] (-) TimerEvent: {}
+[0.121146] (rusty_racer_interfaces) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200719] (-) TimerEvent: {}
+[0.212061] (rusty_racer_interfaces) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.227613] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.301898] (-) TimerEvent: {}
+[0.403640] (-) TimerEvent: {}
+[0.411480] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.430983] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.432075] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.433483] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.442866] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.504860] (-) TimerEvent: {}
+[0.605802] (-) TimerEvent: {}
+[0.624052] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.646204] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.647321] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.648269] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.660091] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.706793] (-) TimerEvent: {}
+[0.807784] (-) TimerEvent: {}
+[0.827854] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.908685] (-) TimerEvent: {}
+[0.998751] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found std_msgs: 4.9.0 (/opt/ros/humble/share/std_msgs/cmake)\n'}
+[1.008783] (-) TimerEvent: {}
+[1.077281] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.091391] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.109788] (-) TimerEvent: {}
+[1.110456] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.138333] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.173556] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.210755] (-) TimerEvent: {}
+[1.227970] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.311706] (-) TimerEvent: {}
+[1.412662] (-) TimerEvent: {}
+[1.514705] (-) TimerEvent: {}
+[1.621558] (-) TimerEvent: {}
+[1.710947] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[1.722619] (-) TimerEvent: {}
+[1.823790] (-) TimerEvent: {}
+[1.924637] (-) TimerEvent: {}
+[2.025757] (-) TimerEvent: {}
+[2.128730] (-) TimerEvent: {}
+[2.229804] (-) TimerEvent: {}
+[2.330685] (-) TimerEvent: {}
+[2.382300] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.431784] (-) TimerEvent: {}
+[2.532650] (-) TimerEvent: {}
+[2.618138] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.633797] (-) TimerEvent: {}
+[2.645219] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[2.654140] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[2.690246] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[2.691150] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[2.691716] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[2.692289] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[2.712446] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[2.734738] (-) TimerEvent: {}
+[2.835647] (-) TimerEvent: {}
+[2.936944] (-) TimerEvent: {}
+[2.987899] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.037815] (-) TimerEvent: {}
+[3.138691] (-) TimerEvent: {}
+[3.239892] (-) TimerEvent: {}
+[3.341647] (-) TimerEvent: {}
+[3.442669] (-) TimerEvent: {}
+[3.540629] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Generating done\n'}
+[3.543843] (-) TimerEvent: {}
+[3.644606] (-) TimerEvent: {}
+[3.707891] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Build files have been written to: /root/AF/build/rusty_racer_interfaces\n'}
+[3.721466] (rusty_racer_interfaces) CommandEnded: {'returncode': 0}
+[3.723477] (rusty_racer_interfaces) JobProgress: {'identifier': 'rusty_racer_interfaces', 'progress': 'build'}
+[3.728998] (rusty_racer_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/AF/build/rusty_racer_interfaces', '--', '-j8', '-l8'], 'cwd': '/root/AF/build/rusty_racer_interfaces', 'env': OrderedDict([('HOSTNAME', '78e23ee94324'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/AF'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/AF/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/AF/install/simulation_pkg:/opt/ros/humble'), ('PWD', '/root/AF/build/rusty_racer_interfaces'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/AF/install/simulation_pkg:/opt/ros/humble')]), 'shell': False}
+[3.843716] (-) TimerEvent: {}
+[3.927810] (rusty_racer_interfaces) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[3.940868] (rusty_racer_interfaces) StdoutLine: {'line': b'[  5%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[3.945907] (-) TimerEvent: {}
+[3.957445] (rusty_racer_interfaces) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_copy_rusty_racer_interfaces\n'}
+[4.046608] (-) TimerEvent: {}
+[4.147770] (-) TimerEvent: {}
+[4.248670] (-) TimerEvent: {}
+[4.308515] (rusty_racer_interfaces) StdoutLine: {'line': b'running egg_info\n'}
+[4.310981] (rusty_racer_interfaces) StdoutLine: {'line': b'creating rusty_racer_interfaces.egg-info\n'}
+[4.313128] (rusty_racer_interfaces) StdoutLine: {'line': b'writing rusty_racer_interfaces.egg-info/PKG-INFO\n'}
+[4.316735] (rusty_racer_interfaces) StdoutLine: {'line': b'writing dependency_links to rusty_racer_interfaces.egg-info/dependency_links.txt\n'}
+[4.320664] (rusty_racer_interfaces) StdoutLine: {'line': b'writing top-level names to rusty_racer_interfaces.egg-info/top_level.txt\n'}
+[4.321716] (rusty_racer_interfaces) StdoutLine: {'line': b"writing manifest file 'rusty_racer_interfaces.egg-info/SOURCES.txt'\n"}
+[4.334809] (rusty_racer_interfaces) StdoutLine: {'line': b"reading manifest file 'rusty_racer_interfaces.egg-info/SOURCES.txt'\n"}
+[4.337606] (rusty_racer_interfaces) StdoutLine: {'line': b"writing manifest file 'rusty_racer_interfaces.egg-info/SOURCES.txt'\n"}
+[4.350913] (-) TimerEvent: {}
+[4.381129] (rusty_racer_interfaces) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_build_rusty_racer_interfaces_egg\n'}
+[4.452669] (-) TimerEvent: {}
+[4.554147] (-) TimerEvent: {}
+[4.655881] (-) TimerEvent: {}
+[4.719243] (rusty_racer_interfaces) StdoutLine: {'line': b'[  5%] Built target rusty_racer_interfaces__cpp\n'}
+[4.744387] (rusty_racer_interfaces) StdoutLine: {'line': b'[  7%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[4.750482] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[4.753520] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[4.757154] (-) TimerEvent: {}
+[4.766156] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rusty_racer_interfaces/msg/detail/lane_deviation__functions.c.o\x1b[0m\n'}
+[4.768313] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_generator_c.dir/rosidl_generator_c/rusty_racer_interfaces/msg/detail/motor_command__functions.c.o\x1b[0m\n'}
+[4.857839] (-) TimerEvent: {}
+[4.901956] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 20%] \x1b[32m\x1b[1mLinking C shared library librusty_racer_interfaces__rosidl_generator_c.so\x1b[0m\n'}
+[4.958756] (-) TimerEvent: {}
+[4.972844] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 20%] Built target rusty_racer_interfaces__rosidl_generator_c\n'}
+[4.997000] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 23%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[5.000985] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[5.008304] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[5.059690] (-) TimerEvent: {}
+[5.161353] (-) TimerEvent: {}
+[5.263897] (-) TimerEvent: {}
+[5.370063] (-) TimerEvent: {}
+[5.473921] (-) TimerEvent: {}
+[5.514916] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rusty_racer_interfaces/msg/lane_deviation__type_support.cpp.o\x1b[0m\n'}
+[5.522255] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/rusty_racer_interfaces/msg/motor_command__type_support.cpp.o\x1b[0m\n'}
+[5.574766] (-) TimerEvent: {}
+[5.621747] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rusty_racer_interfaces/msg/detail/lane_deviation__type_support.cpp.o\x1b[0m\n'}
+[5.626041] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/rusty_racer_interfaces/msg/detail/motor_command__type_support.cpp.o\x1b[0m\n'}
+[5.675638] (-) TimerEvent: {}
+[5.692216] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rusty_racer_interfaces/msg/detail/dds_fastrtps/lane_deviation__type_support.cpp.o\x1b[0m\n'}
+[5.780735] (-) TimerEvent: {}
+[5.810753] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rusty_racer_interfaces/msg/lane_deviation__type_support.cpp.o\x1b[0m\n'}
+[5.881726] (-) TimerEvent: {}
+[5.921131] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/rusty_racer_interfaces/msg/motor_command__type_support.cpp.o\x1b[0m\n'}
+[5.923200] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rusty_racer_interfaces/msg/detail/lane_deviation__type_support.c.o\x1b[0m\n'}
+[5.942805] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rusty_racer_interfaces/msg/detail/lane_deviation__type_support_c.cpp.o\x1b[0m\n'}
+[5.982895] (-) TimerEvent: {}
+[6.017403] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library librusty_racer_interfaces__rosidl_typesupport_c.so\x1b[0m\n'}
+[6.083784] (-) TimerEvent: {}
+[6.092211] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/rusty_racer_interfaces/msg/detail/motor_command__type_support.c.o\x1b[0m\n'}
+[6.148075] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 56%] Built target rusty_racer_interfaces__rosidl_typesupport_c\n'}
+[6.166870] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/rusty_racer_interfaces/msg/detail/dds_fastrtps/motor_command__type_support.cpp.o\x1b[0m\n'}
+[6.184864] (-) TimerEvent: {}
+[6.250666] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/rusty_racer_interfaces/msg/detail/motor_command__type_support_c.cpp.o\x1b[0m\n'}
+[6.272953] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking C shared library librusty_racer_interfaces__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[6.286750] (-) TimerEvent: {}
+[6.300135] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library librusty_racer_interfaces__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[6.392996] (-) TimerEvent: {}
+[6.401751] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 66%] Built target rusty_racer_interfaces__rosidl_typesupport_introspection_c\n'}
+[6.433333] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 66%] Built target rusty_racer_interfaces__rosidl_typesupport_cpp\n'}
+[6.493740] (-) TimerEvent: {}
+[6.594743] (-) TimerEvent: {}
+[6.630195] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 69%] \x1b[32m\x1b[1mLinking CXX shared library librusty_racer_interfaces__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[6.695796] (-) TimerEvent: {}
+[6.798861] (-) TimerEvent: {}
+[6.840766] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 69%] Built target rusty_racer_interfaces__rosidl_typesupport_introspection_cpp\n'}
+[6.899845] (-) TimerEvent: {}
+[7.000710] (-) TimerEvent: {}
+[7.009320] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 71%] \x1b[32m\x1b[1mLinking CXX shared library librusty_racer_interfaces__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[7.031783] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library librusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[7.100933] (-) TimerEvent: {}
+[7.164246] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 74%] Built target rusty_racer_interfaces__rosidl_typesupport_fastrtps_c\n'}
+[7.176953] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 74%] Built target rusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp\n'}
+[7.201773] (-) TimerEvent: {}
+[7.212834] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 74%] Built target rusty_racer_interfaces\n'}
+[7.252976] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 76%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[7.302895] (-) TimerEvent: {}
+[7.403782] (-) TimerEvent: {}
+[7.504790] (-) TimerEvent: {}
+[7.609746] (-) TimerEvent: {}
+[7.710781] (-) TimerEvent: {}
+[7.811780] (-) TimerEvent: {}
+[7.913134] (-) TimerEvent: {}
+[8.013756] (-) TimerEvent: {}
+[8.114707] (-) TimerEvent: {}
+[8.215768] (-) TimerEvent: {}
+[8.316730] (-) TimerEvent: {}
+[8.417707] (-) TimerEvent: {}
+[8.473804] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 76%] Built target rusty_racer_interfaces__py\n'}
+[8.518725] (-) TimerEvent: {}
+[8.554903] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rusty_racer_interfaces/msg/_lane_deviation_s.c.o\x1b[0m\n'}
+[8.558271] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 82%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rusty_racer_interfaces/msg/_motor_command_s.c.o\x1b[0m\n'}
+[8.619087] (-) TimerEvent: {}
+[8.720905] (-) TimerEvent: {}
+[8.822695] (-) TimerEvent: {}
+[8.892900] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 84%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/rusty_racer_interfaces/librusty_racer_interfaces__rosidl_generator_py.so\x1b[0m\n'}
+[8.922942] (-) TimerEvent: {}
+[8.988274] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 84%] Built target rusty_racer_interfaces__rosidl_generator_py\n'}
+[9.024032] (-) TimerEvent: {}
+[9.059872] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/rusty_racer_interfaces/_rusty_racer_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[9.063595] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/rusty_racer_interfaces/_rusty_racer_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[9.065133] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding C object CMakeFiles/rusty_racer_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/rusty_racer_interfaces/_rusty_racer_interfaces_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[9.124707] (-) TimerEvent: {}
+[9.228631] (-) TimerEvent: {}
+[9.330735] (-) TimerEvent: {}
+[9.409213] (rusty_racer_interfaces) StdoutLine: {'line': b'[ 94%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.433515] (-) TimerEvent: {}
+[9.475781] (rusty_racer_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.536769] (-) TimerEvent: {}
+[9.537968] (rusty_racer_interfaces) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[9.623316] (rusty_racer_interfaces) StdoutLine: {'line': b'[100%] Built target rusty_racer_interfaces__rosidl_typesupport_c__pyext\n'}
+[9.637681] (-) TimerEvent: {}
+[9.660154] (rusty_racer_interfaces) StdoutLine: {'line': b'[100%] Built target rusty_racer_interfaces__rosidl_typesupport_introspection_c__pyext\n'}
+[9.664944] (rusty_racer_interfaces) StdoutLine: {'line': b'[100%] Built target rusty_racer_interfaces__rosidl_typesupport_fastrtps_c__pyext\n'}
+[9.716292] (rusty_racer_interfaces) CommandEnded: {'returncode': 0}
+[9.724035] (rusty_racer_interfaces) JobProgress: {'identifier': 'rusty_racer_interfaces', 'progress': 'install'}
+[9.738959] (rusty_racer_interfaces) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/AF/build/rusty_racer_interfaces'], 'cwd': '/root/AF/build/rusty_racer_interfaces', 'env': OrderedDict([('HOSTNAME', '78e23ee94324'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/AF'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/AF/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/AF/install/simulation_pkg:/opt/ros/humble'), ('PWD', '/root/AF/build/rusty_racer_interfaces'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/AF/install/simulation_pkg:/opt/ros/humble')]), 'shell': False}
+[9.740773] (-) TimerEvent: {}
+[9.749915] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[9.754917] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/ament_index/resource_index/rosidl_interfaces/rusty_racer_interfaces\n'}
+[9.760973] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces\n'}
+[9.765956] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg\n'}
+[9.770505] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/rosidl_generator_c__visibility_control.h\n'}
+[9.777699] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/lane_deviation.h\n'}
+[9.784505] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail\n'}
+[9.790540] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__struct.h\n'}
+[9.796240] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__functions.h\n'}
+[9.803975] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__type_support.h\n'}
+[9.810484] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__functions.c\n'}
+[9.817439] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__struct.h\n'}
+[9.824498] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__functions.c\n'}
+[9.832487] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__functions.h\n'}
+[9.839597] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__type_support.h\n'}
+[9.841735] (-) TimerEvent: {}
+[9.848133] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/motor_command.h\n'}
+[9.858676] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/library_path.sh\n'}
+[9.865974] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/library_path.dsv\n'}
+[9.874901] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_generator_c.so\n'}
+[9.887009] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_generator_c.so" to ""\n'}
+[9.888693] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces\n'}
+[9.891176] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg\n'}
+[9.893716] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail\n'}
+[9.896276] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__rosidl_typesupport_fastrtps_c.h\n'}
+[9.905604] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__rosidl_typesupport_fastrtps_c.h\n'}
+[9.914749] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[9.922791] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_fastrtps_c.so\n'}
+[9.932260] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[9.933276] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces\n'}
+[9.935089] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg\n'}
+[9.937314] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/motor_command.hpp\n'}
+[9.942483] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/lane_deviation.hpp\n'}
+[9.943732] (-) TimerEvent: {}
+[9.949986] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail\n'}
+[9.951933] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__builder.hpp\n'}
+[9.958689] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__traits.hpp\n'}
+[9.963673] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__traits.hpp\n'}
+[9.971422] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__type_support.hpp\n'}
+[9.978443] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__type_support.hpp\n'}
+[9.984731] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__struct.hpp\n'}
+[9.991882] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__builder.hpp\n'}
+[9.997387] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__struct.hpp\n'}
+[10.004453] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[10.009674] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces\n'}
+[10.011292] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg\n'}
+[10.013353] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[10.021132] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail\n'}
+[10.024719] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[10.032826] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/dds_fastrtps\n'}
+[10.037305] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[10.044264] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp.so\n'}
+[10.045148] (-) TimerEvent: {}
+[10.053307] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[10.054753] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces\n'}
+[10.056041] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg\n'}
+[10.057298] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail\n'}
+[10.059784] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__rosidl_typesupport_introspection_c.h\n'}
+[10.066080] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__type_support.c\n'}
+[10.075707] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__type_support.c\n'}
+[10.083496] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__rosidl_typesupport_introspection_c.h\n'}
+[10.090803] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[10.098244] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_introspection_c.so\n'}
+[10.107283] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_introspection_c.so" to ""\n'}
+[10.109474] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_c.so\n'}
+[10.120103] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_c.so" to ""\n'}
+[10.124480] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces\n'}
+[10.127215] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg\n'}
+[10.129309] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Up-to-date: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail\n'}
+[10.131448] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[10.138732] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__type_support.cpp\n'}
+[10.146060] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/motor_command__type_support.cpp\n'}
+[10.147615] (-) TimerEvent: {}
+[10.154378] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/include/rusty_racer_interfaces/rusty_racer_interfaces/msg/detail/lane_deviation__rosidl_typesupport_introspection_cpp.hpp\n'}
+[10.161037] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_introspection_cpp.so\n'}
+[10.171247] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[10.173352] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_cpp.so\n'}
+[10.182088] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_typesupport_cpp.so" to ""\n'}
+[10.183313] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/pythonpath.sh\n'}
+[10.191067] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/pythonpath.dsv\n'}
+[10.195768] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces-0.0.1-py3.10.egg-info\n'}
+[10.201312] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces-0.0.1-py3.10.egg-info/PKG-INFO\n'}
+[10.206858] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces-0.0.1-py3.10.egg-info/SOURCES.txt\n'}
+[10.212884] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces-0.0.1-py3.10.egg-info/top_level.txt\n'}
+[10.219367] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces-0.0.1-py3.10.egg-info/dependency_links.txt\n'}
+[10.226455] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces\n'}
+[10.230729] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.238905] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg\n'}
+[10.241991] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/_motor_command_s.c\n'}
+[10.248270] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/_lane_deviation_s.c\n'}
+[10.249155] (-) TimerEvent: {}
+[10.254998] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/_lane_deviation.py\n'}
+[10.262095] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/__init__.py\n'}
+[10.271229] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/_motor_command.py\n'}
+[10.280613] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/librusty_racer_interfaces__rosidl_generator_py.so\n'}
+[10.289933] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/_rusty_racer_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[10.295927] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.302873] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/__init__.py\n'}
+[10.308531] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.316774] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/_rusty_racer_interfaces_s.ep.rosidl_typesupport_c.c\n'}
+[10.326753] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/_rusty_racer_interfaces_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[10.349662] (-) TimerEvent: {}
+[10.418371] (rusty_racer_interfaces) StdoutLine: {'line': b"Listing '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces'...\n"}
+[10.420977] (rusty_racer_interfaces) StdoutLine: {'line': b"Compiling '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/__init__.py'...\n"}
+[10.423335] (rusty_racer_interfaces) StdoutLine: {'line': b"Listing '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg'...\n"}
+[10.424465] (rusty_racer_interfaces) StdoutLine: {'line': b"Compiling '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/__init__.py'...\n"}
+[10.425508] (rusty_racer_interfaces) StdoutLine: {'line': b"Compiling '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/_lane_deviation.py'...\n"}
+[10.428112] (rusty_racer_interfaces) StdoutLine: {'line': b"Compiling '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/msg/_motor_command.py'...\n"}
+[10.432457] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.440604] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[10.442376] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.450286] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[10.451509] (-) TimerEvent: {}
+[10.452658] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[10.461637] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages/rusty_racer_interfaces/rusty_racer_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[10.462760] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_generator_py.so\n'}
+[10.472886] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_interfaces/lib/librusty_racer_interfaces__rosidl_generator_py.so" to ""\n'}
+[10.475701] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/msg/LaneDeviation.idl\n'}
+[10.484968] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/msg/MotorCommand.idl\n'}
+[10.492665] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/msg/LaneDeviation.msg\n'}
+[10.497805] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/msg/MotorCommand.msg\n'}
+[10.506098] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/ament_index/resource_index/package_run_dependencies/rusty_racer_interfaces\n'}
+[10.514246] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/ament_index/resource_index/parent_prefix_path/rusty_racer_interfaces\n'}
+[10.521318] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/ament_prefix_path.sh\n'}
+[10.527670] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/ament_prefix_path.dsv\n'}
+[10.534378] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/path.sh\n'}
+[10.540748] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/environment/path.dsv\n'}
+[10.546342] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/local_setup.bash\n'}
+[10.552248] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/local_setup.sh\n'}
+[10.553564] (-) TimerEvent: {}
+[10.558807] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/local_setup.zsh\n'}
+[10.564292] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/local_setup.dsv\n'}
+[10.572714] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/package.dsv\n'}
+[10.582338] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/ament_index/resource_index/packages/rusty_racer_interfaces\n'}
+[10.590133] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_generator_cExport.cmake\n'}
+[10.595485] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_generator_cExport-noconfig.cmake\n'}
+[10.601987] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[10.607915] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[10.614712] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_generator_cppExport.cmake\n'}
+[10.624450] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[10.632655] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[10.640316] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_introspection_cExport.cmake\n'}
+[10.647866] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[10.654418] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_cExport.cmake\n'}
+[10.655635] (-) TimerEvent: {}
+[10.662275] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[10.670703] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[10.678989] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[10.687579] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_cppExport.cmake\n'}
+[10.695052] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfaces__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[10.701935] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_generator_pyExport.cmake\n'}
+[10.708231] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/export_rusty_racer_interfaces__rosidl_generator_pyExport-noconfig.cmake\n'}
+[10.714547] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rosidl_cmake-extras.cmake\n'}
+[10.723447] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[10.731542] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[10.742318] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[10.756716] (-) TimerEvent: {}
+[10.770329] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[10.784655] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[10.795073] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[10.803615] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfacesConfig.cmake\n'}
+[10.811502] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake/rusty_racer_interfacesConfig-version.cmake\n'}
+[10.822864] (rusty_racer_interfaces) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/package.xml\n'}
+[10.846239] (rusty_racer_interfaces) CommandEnded: {'returncode': 0}
+[10.857799] (-) TimerEvent: {}
+[10.958679] (-) TimerEvent: {}
+[11.032764] (rusty_racer_interfaces) JobEnded: {'identifier': 'rusty_racer_interfaces', 'rc': 0}
+[11.038288] (-) EventReactorShutdown: {}

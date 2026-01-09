@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/rusty_racer_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rusty_racer_interfaces/msg/_lane_deviation_s.c.o"
+  "CMakeFiles/rusty_racer_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rusty_racer_interfaces/msg/_lane_deviation_s.c.o.d"
+  "CMakeFiles/rusty_racer_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rusty_racer_interfaces/msg/_motor_command_s.c.o"
+  "CMakeFiles/rusty_racer_interfaces__rosidl_generator_py.dir/rosidl_generator_py/rusty_racer_interfaces/msg/_motor_command_s.c.o.d"
+  "rosidl_generator_py/rusty_racer_interfaces/librusty_racer_interfaces__rosidl_generator_py.pdb"
+  "rosidl_generator_py/rusty_racer_interfaces/librusty_racer_interfaces__rosidl_generator_py.so"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/rusty_racer_interfaces__rosidl_generator_py.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

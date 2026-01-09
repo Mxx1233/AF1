@@ -1,0 +1,38 @@
+[0.047s] Invoking command in '/root/AF/build/rusty_racer_control': AMENT_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/root/AF/install/rusty_racer_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+[0.347s] [35m[1mConsolidate compiler generated dependencies of target gtest[0m
+[0.348s] [35m[1mConsolidate compiler generated dependencies of target gtest_main[0m
+[0.350s] [35m[1mConsolidate compiler generated dependencies of target control_node[0m
+[0.614s] [ 25%] Built target gtest_main
+[0.633s] [ 50%] Built target gtest
+[0.671s] [35m[1mConsolidate compiler generated dependencies of target rusty_racer_control_test[0m
+[0.882s] [100%] Built target rusty_racer_control_test
+[0.883s] [100%] Built target control_node
+[0.909s] Invoked command in '/root/AF/build/rusty_racer_control' returned '0': AMENT_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/root/AF/install/rusty_racer_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+[0.932s] Invoking command in '/root/AF/build/rusty_racer_control': AMENT_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/root/AF/install/rusty_racer_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /root/AF/build/rusty_racer_control
+[0.952s] -- Install configuration: ""
+[0.954s] -- Up-to-date: /root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node
+[0.956s] -- Up-to-date: /root/AF/install/rusty_racer_control/include
+[0.957s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/.DS_Store
+[0.958s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control
+[0.960s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/control_node.h
+[0.961s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/.DS_Store
+[0.962s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/laengsfuehrung_controller.h
+[0.963s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/motor_mapping.h
+[0.964s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/lateral_controller.h
+[0.965s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/common.h
+[0.968s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/package_run_dependencies/rusty_racer_control
+[0.970s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/parent_prefix_path/rusty_racer_control
+[0.971s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.sh
+[0.972s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.dsv
+[0.974s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.sh
+[0.976s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.dsv
+[0.978s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.bash
+[0.982s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.sh
+[0.983s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.zsh
+[0.984s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.dsv
+[0.986s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.dsv
+[0.993s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/packages/rusty_racer_control
+[0.994s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig.cmake
+[0.995s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig-version.cmake
+[0.997s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.xml
+[1.003s] Invoked command in '/root/AF/build/rusty_racer_control' returned '0': AMENT_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/root/AF/install/rusty_racer_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /root/AF/build/rusty_racer_control

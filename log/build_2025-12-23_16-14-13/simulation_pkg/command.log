@@ -1,0 +1,2 @@
+Invoking command in '/root/AF/build/simulation_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/simulation_pkg -- -j8 -l8
+Invoked command in '/root/AF/build/simulation_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/simulation_pkg -- -j8 -l8

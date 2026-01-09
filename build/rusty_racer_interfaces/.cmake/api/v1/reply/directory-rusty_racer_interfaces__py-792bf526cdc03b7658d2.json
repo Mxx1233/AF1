@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "rusty_racer_interfaces__py",
+		"source" : "/root/AF/build/rusty_racer_interfaces/rusty_racer_interfaces__py"
+	}
+}

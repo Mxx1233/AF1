@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-f8f0d2b85a0297ad8077.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "rusty_racer_interfaces__py",
+					"jsonFile" : "directory-rusty_racer_interfaces__py-792bf526cdc03b7658d2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/root/AF/build/rusty_racer_interfaces/rusty_racer_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "rusty_racer_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_rusty_racer_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_rusty_racer_interfaces_egg-fd71ace80d311d16e897.json",
+					"name" : "ament_cmake_python_build_rusty_racer_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_rusty_racer_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_rusty_racer_interfaces-d04a1c7a9b8cf2a89218.json",
+					"name" : "ament_cmake_python_copy_rusty_racer_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces-341ea73e61e905c5ce66.json",
+					"name" : "rusty_racer_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__cpp-0e4960701db6c07e4e85.json",
+					"name" : "rusty_racer_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "rusty_racer_interfaces__py::@8f95992f005998be92a1",
+					"jsonFile" : "target-rusty_racer_interfaces__py-68c0c4b0bc38758a8082.json",
+					"name" : "rusty_racer_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_generator_c-d6309d5bec0f2a990e43.json",
+					"name" : "rusty_racer_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_generator_py-1601c3315c43fdc6726b.json",
+					"name" : "rusty_racer_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_c-5ab68ace679767980c49.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_c__pyext-7b64c74853dd7641ff8c.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_cpp-cb4a15b7df8197f813a0.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_fastrtps_c-71c2f2295e5d0fd602e9.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_fastrtps_c__pyext-4d8b1998d44bad56962f.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp-5906f4cdeca854e5b45d.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_introspection_c-9c01c909ac01299ab046.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_introspection_c__pyext-f5fc1aae96d80920d2d6.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces__rosidl_typesupport_introspection_cpp-78247339ca119b84277a.json",
+					"name" : "rusty_racer_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rusty_racer_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rusty_racer_interfaces_uninstall-aca159ac044d5c03fefb.json",
+					"name" : "rusty_racer_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f12b99f89a89ce5cc40b.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/root/AF/build/rusty_racer_interfaces",
+		"source" : "/root/AF/src/rusty_racer_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

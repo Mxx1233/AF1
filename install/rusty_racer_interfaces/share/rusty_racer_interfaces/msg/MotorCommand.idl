@@ -1,0 +1,33 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rusty_racer_interfaces/msg/MotorCommand.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module rusty_racer_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "电机控制命令" "\n"
+      "从 controller_node 发布给 uc_bridge_adapter_node")
+    struct MotorCommand {
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "转向角(弧度)" "\n"
+        "舵机的期望转向角度" "\n"
+        "正值 = 右转" "\n"
+        "负值 = 左转" "\n"
+        "范围建议：[-0.52, 0.52] (约±30度)")
+      float steering_angle;
+
+      @verbatim (language="comment", text=
+        "电机控制级别" "\n"
+        "归一化的电机驱动信号，范围 [-1.0, 1.0]" "\n"
+        "(0.0, 1.0]  -> 前进（油门）" "\n"
+        " 0.0        -> 停止/空挡" "\n"
+        "[-1.0, 0.0) -> 倒退或主动制动" "\n"
+        "注意：第一阶段只使用 [0.0, 1.0] 范围")
+      float motor_level;
+    };
+  };
+};

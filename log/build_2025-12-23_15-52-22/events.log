@@ -1,0 +1,321 @@
+[0.000000] (-) TimerEvent: {}
+[0.000467] (-) JobUnselected: {'identifier': 'low_level_pkg'}
+[0.001144] (-) JobUnselected: {'identifier': 'psaf_configuration'}
+[0.001469] (-) JobUnselected: {'identifier': 'psaf_firststeps'}
+[0.001655] (-) JobUnselected: {'identifier': 'psaf_launch'}
+[0.001878] (-) JobUnselected: {'identifier': 'rusty_racer_interfaces'}
+[0.002057] (-) JobUnselected: {'identifier': 'simulation_pkg'}
+[0.002300] (rusty_racer_control) JobQueued: {'identifier': 'rusty_racer_control', 'dependencies': OrderedDict([('rusty_racer_interfaces', '/root/AF/install/rusty_racer_interfaces')])}
+[0.002621] (rusty_racer_control) JobStarted: {'identifier': 'rusty_racer_control'}
+[0.051928] (rusty_racer_control) JobProgress: {'identifier': 'rusty_racer_control', 'progress': 'cmake'}
+[0.056407] (rusty_racer_control) Command: {'cmd': ['/usr/bin/cmake', '/root/AF/src/rusty_racer_control', '-DCMAKE_INSTALL_PREFIX=/root/AF/install/rusty_racer_control'], 'cwd': '/root/AF/build/rusty_racer_control', 'env': OrderedDict([('HOSTNAME', '78e23ee94324'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/AF/install/rusty_racer_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/AF'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/AF/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/opt/ros/humble'), ('PWD', '/root/AF/build/rusty_racer_control'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/opt/ros/humble')]), 'shell': False}
+[0.133127] (-) TimerEvent: {}
+[0.234836] (-) TimerEvent: {}
+[0.262607] (rusty_racer_control) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.335965] (-) TimerEvent: {}
+[0.385530] (rusty_racer_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.421025] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.437004] (-) TimerEvent: {}
+[0.537918] (-) TimerEvent: {}
+[0.644073] (-) TimerEvent: {}
+[0.749090] (-) TimerEvent: {}
+[0.751251] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.772911] (rusty_racer_control) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.774393] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.775370] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.788243] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.850030] (-) TimerEvent: {}
+[0.951031] (-) TimerEvent: {}
+[1.022204] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.049711] (rusty_racer_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.051274] (-) TimerEvent: {}
+[1.051875] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.053005] (rusty_racer_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.072168] (rusty_racer_control) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.151906] (-) TimerEvent: {}
+[1.252946] (-) TimerEvent: {}
+[1.293013] (rusty_racer_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[1.354091] (-) TimerEvent: {}
+[1.454933] (-) TimerEvent: {}
+[1.555879] (-) TimerEvent: {}
+[1.563001] (rusty_racer_control) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.657063] (-) TimerEvent: {}
+[1.717608] (rusty_racer_control) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.742173] (rusty_racer_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.757910] (-) TimerEvent: {}
+[1.771356] (rusty_racer_control) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.807163] (rusty_racer_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.858965] (-) TimerEvent: {}
+[1.859819] (rusty_racer_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.959869] (-) TimerEvent: {}
+[2.014234] (rusty_racer_control) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.026769] (rusty_racer_control) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.060869] (-) TimerEvent: {}
+[2.161936] (-) TimerEvent: {}
+[2.252090] (rusty_racer_control) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[2.262839] (-) TimerEvent: {}
+[2.304907] (rusty_racer_control) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[2.363996] (-) TimerEvent: {}
+[2.389834] (rusty_racer_control) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[2.434021] (rusty_racer_control) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[2.464938] (-) TimerEvent: {}
+[2.565859] (-) TimerEvent: {}
+[2.635864] (rusty_racer_control) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[2.638394] (rusty_racer_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.666875] (-) TimerEvent: {}
+[2.767843] (-) TimerEvent: {}
+[2.840484] (rusty_racer_control) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.843213] (rusty_racer_control) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[2.868829] (-) TimerEvent: {}
+[2.970043] (-) TimerEvent: {}
+[3.035047] (rusty_racer_control) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[3.066300] (rusty_racer_control) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[3.070938] (-) TimerEvent: {}
+[3.110921] (rusty_racer_control) StdoutLine: {'line': b'-- Found tf2: 0.25.16 (/opt/ros/humble/share/tf2/cmake)\n'}
+[3.148240] (rusty_racer_control) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[3.171836] (-) TimerEvent: {}
+[3.208384] (rusty_racer_control) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[3.210768] (rusty_racer_control) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[3.211431] (rusty_racer_control) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[3.272956] (-) TimerEvent: {}
+[3.373897] (-) TimerEvent: {}
+[3.480918] (-) TimerEvent: {}
+[3.589186] (-) TimerEvent: {}
+[3.633740] (rusty_racer_control) StdoutLine: {'line': b'-- Found rusty_racer_interfaces: 0.0.1 (/root/AF/install/rusty_racer_interfaces/share/rusty_racer_interfaces/cmake)\n'}
+[3.690173] (-) TimerEvent: {}
+[3.717490] (rusty_racer_control) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[3.734406] (rusty_racer_control) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[3.751862] (rusty_racer_control) StdoutLine: {'line': b'-- Found ament_lint_common: 0.12.14 (/opt/ros/humble/share/ament_lint_common/cmake)\n'}
+[3.790947] (-) TimerEvent: {}
+[3.891848] (-) TimerEvent: {}
+[3.971737] (rusty_racer_control) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[3.992888] (-) TimerEvent: {}
+[4.015711] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[4.050572] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[4.051301] (rusty_racer_control) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /root/AF/src/rusty_racer_control/include;$<BUILD_INTERFACE:/root/AF/src/rusty_racer_control/include>\n'}
+[4.052017] (rusty_racer_control) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[4.075194] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'cpplint' to check C / C++ code against the Google style\n"}
+[4.075885] (rusty_racer_control) StdoutLine: {'line': b'-- Configured cpplint exclude dirs and/or files: \n'}
+[4.081653] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[4.091157] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.093854] (-) TimerEvent: {}
+[4.099661] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[4.136485] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[4.137573] (rusty_racer_control) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[4.143964] (rusty_racer_control) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.168150] (rusty_racer_control) StdoutLine: {'line': b'-- Configuring done\n'}
+[4.194916] (-) TimerEvent: {}
+[4.295877] (-) TimerEvent: {}
+[4.380718] (rusty_racer_control) StdoutLine: {'line': b'-- Generating done\n'}
+[4.396926] (-) TimerEvent: {}
+[4.445640] (rusty_racer_control) StdoutLine: {'line': b'-- Build files have been written to: /root/AF/build/rusty_racer_control\n'}
+[4.460333] (rusty_racer_control) CommandEnded: {'returncode': 0}
+[4.462159] (rusty_racer_control) JobProgress: {'identifier': 'rusty_racer_control', 'progress': 'build'}
+[4.464911] (rusty_racer_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/root/AF/build/rusty_racer_control', '--', '-j8', '-l8'], 'cwd': '/root/AF/build/rusty_racer_control', 'env': OrderedDict([('HOSTNAME', '78e23ee94324'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/AF/install/rusty_racer_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/AF'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/AF/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/opt/ros/humble'), ('PWD', '/root/AF/build/rusty_racer_control'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/opt/ros/humble')]), 'shell': False}
+[4.497972] (-) TimerEvent: {}
+[4.599065] (-) TimerEvent: {}
+[4.700964] (-) TimerEvent: {}
+[4.720939] (rusty_racer_control) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/control_node.dir/src/control_node.cpp.o\x1b[0m\n'}
+[4.722036] (rusty_racer_control) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[4.723209] (rusty_racer_control) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[4.801835] (-) TimerEvent: {}
+[4.902952] (-) TimerEvent: {}
+[5.003850] (-) TimerEvent: {}
+[5.104991] (-) TimerEvent: {}
+[5.205967] (-) TimerEvent: {}
+[5.307056] (-) TimerEvent: {}
+[5.408076] (-) TimerEvent: {}
+[5.508911] (-) TimerEvent: {}
+[5.609904] (-) TimerEvent: {}
+[5.710874] (-) TimerEvent: {}
+[5.812067] (-) TimerEvent: {}
+[5.913323] (-) TimerEvent: {}
+[6.014945] (-) TimerEvent: {}
+[6.166651] (-) TimerEvent: {}
+[6.208364] (rusty_racer_control) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[6.266857] (-) TimerEvent: {}
+[6.311614] (rusty_racer_control) StdoutLine: {'line': b'[ 50%] Built target gtest_main\n'}
+[6.367838] (-) TimerEvent: {}
+[6.469052] (-) TimerEvent: {}
+[6.570080] (-) TimerEvent: {}
+[6.670864] (-) TimerEvent: {}
+[6.771945] (-) TimerEvent: {}
+[6.872895] (-) TimerEvent: {}
+[6.974021] (-) TimerEvent: {}
+[7.075259] (-) TimerEvent: {}
+[7.176963] (-) TimerEvent: {}
+[7.277921] (-) TimerEvent: {}
+[7.379037] (-) TimerEvent: {}
+[7.480047] (-) TimerEvent: {}
+[7.581063] (-) TimerEvent: {}
+[7.681981] (-) TimerEvent: {}
+[7.782995] (-) TimerEvent: {}
+[7.883935] (-) TimerEvent: {}
+[7.985019] (-) TimerEvent: {}
+[8.086001] (-) TimerEvent: {}
+[8.187099] (-) TimerEvent: {}
+[8.287871] (-) TimerEvent: {}
+[8.389034] (-) TimerEvent: {}
+[8.489917] (-) TimerEvent: {}
+[8.591048] (-) TimerEvent: {}
+[8.691839] (-) TimerEvent: {}
+[8.792891] (-) TimerEvent: {}
+[8.893967] (-) TimerEvent: {}
+[8.982409] (rusty_racer_control) StdoutLine: {'line': b'[ 62%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[8.994837] (-) TimerEvent: {}
+[9.095892] (-) TimerEvent: {}
+[9.196840] (-) TimerEvent: {}
+[9.297904] (-) TimerEvent: {}
+[9.351009] (rusty_racer_control) StdoutLine: {'line': b'[ 62%] Built target gtest\n'}
+[9.398920] (-) TimerEvent: {}
+[9.408219] (rusty_racer_control) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/rusty_racer_control_test.dir/test/test_control_node.cpp.o\x1b[0m\n'}
+[9.499883] (-) TimerEvent: {}
+[9.600885] (-) TimerEvent: {}
+[9.701900] (-) TimerEvent: {}
+[9.802944] (-) TimerEvent: {}
+[9.904075] (-) TimerEvent: {}
+[10.005053] (-) TimerEvent: {}
+[10.106040] (-) TimerEvent: {}
+[10.206866] (-) TimerEvent: {}
+[10.308047] (-) TimerEvent: {}
+[10.408954] (-) TimerEvent: {}
+[10.509907] (-) TimerEvent: {}
+[10.610978] (-) TimerEvent: {}
+[10.711994] (-) TimerEvent: {}
+[10.813252] (-) TimerEvent: {}
+[10.914996] (-) TimerEvent: {}
+[11.015974] (-) TimerEvent: {}
+[11.116848] (-) TimerEvent: {}
+[11.217904] (-) TimerEvent: {}
+[11.319026] (-) TimerEvent: {}
+[11.419937] (-) TimerEvent: {}
+[11.536749] (-) TimerEvent: {}
+[11.637908] (-) TimerEvent: {}
+[11.688669] (rusty_racer_control) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking CXX executable rusty_racer_control_test\x1b[0m\n'}
+[11.738850] (-) TimerEvent: {}
+[11.841067] (-) TimerEvent: {}
+[11.941864] (-) TimerEvent: {}
+[12.042819] (-) TimerEvent: {}
+[12.143876] (-) TimerEvent: {}
+[12.244852] (-) TimerEvent: {}
+[12.346029] (-) TimerEvent: {}
+[12.408075] (rusty_racer_control) StdoutLine: {'line': b'[ 87%] Built target rusty_racer_control_test\n'}
+[12.446871] (-) TimerEvent: {}
+[12.548090] (-) TimerEvent: {}
+[12.648825] (-) TimerEvent: {}
+[12.749926] (-) TimerEvent: {}
+[12.851039] (-) TimerEvent: {}
+[12.952067] (-) TimerEvent: {}
+[13.053050] (-) TimerEvent: {}
+[13.153891] (-) TimerEvent: {}
+[13.254897] (-) TimerEvent: {}
+[13.355913] (-) TimerEvent: {}
+[13.457042] (-) TimerEvent: {}
+[13.558043] (-) TimerEvent: {}
+[13.659034] (-) TimerEvent: {}
+[13.760001] (-) TimerEvent: {}
+[13.861084] (-) TimerEvent: {}
+[13.962133] (-) TimerEvent: {}
+[14.062956] (-) TimerEvent: {}
+[14.163816] (-) TimerEvent: {}
+[14.264911] (-) TimerEvent: {}
+[14.365881] (-) TimerEvent: {}
+[14.466907] (-) TimerEvent: {}
+[14.567829] (-) TimerEvent: {}
+[14.669103] (-) TimerEvent: {}
+[14.769812] (-) TimerEvent: {}
+[14.870910] (-) TimerEvent: {}
+[14.972029] (-) TimerEvent: {}
+[15.073014] (-) TimerEvent: {}
+[15.174014] (-) TimerEvent: {}
+[15.274970] (-) TimerEvent: {}
+[15.375903] (-) TimerEvent: {}
+[15.477112] (-) TimerEvent: {}
+[15.577871] (-) TimerEvent: {}
+[15.679001] (-) TimerEvent: {}
+[15.779973] (-) TimerEvent: {}
+[15.881056] (-) TimerEvent: {}
+[15.981856] (-) TimerEvent: {}
+[16.083048] (-) TimerEvent: {}
+[16.184042] (-) TimerEvent: {}
+[16.285004] (-) TimerEvent: {}
+[16.385962] (-) TimerEvent: {}
+[16.487017] (-) TimerEvent: {}
+[16.588060] (-) TimerEvent: {}
+[16.688992] (-) TimerEvent: {}
+[16.790099] (-) TimerEvent: {}
+[16.891070] (-) TimerEvent: {}
+[16.992100] (-) TimerEvent: {}
+[17.093002] (-) TimerEvent: {}
+[17.193955] (-) TimerEvent: {}
+[17.295113] (-) TimerEvent: {}
+[17.395861] (-) TimerEvent: {}
+[17.496901] (-) TimerEvent: {}
+[17.598026] (-) TimerEvent: {}
+[17.700179] (-) TimerEvent: {}
+[17.801154] (-) TimerEvent: {}
+[17.901978] (-) TimerEvent: {}
+[18.003092] (-) TimerEvent: {}
+[18.115846] (-) TimerEvent: {}
+[18.216848] (-) TimerEvent: {}
+[18.317871] (-) TimerEvent: {}
+[18.418844] (-) TimerEvent: {}
+[18.519848] (-) TimerEvent: {}
+[18.620843] (-) TimerEvent: {}
+[18.721863] (-) TimerEvent: {}
+[18.818400] (rusty_racer_control) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable control_node\x1b[0m\n'}
+[18.822827] (-) TimerEvent: {}
+[18.923954] (-) TimerEvent: {}
+[19.024856] (-) TimerEvent: {}
+[19.125916] (-) TimerEvent: {}
+[19.226937] (-) TimerEvent: {}
+[19.328004] (-) TimerEvent: {}
+[19.428837] (-) TimerEvent: {}
+[19.529816] (-) TimerEvent: {}
+[19.630847] (-) TimerEvent: {}
+[19.731855] (-) TimerEvent: {}
+[19.832813] (-) TimerEvent: {}
+[19.933810] (-) TimerEvent: {}
+[20.034849] (-) TimerEvent: {}
+[20.135879] (-) TimerEvent: {}
+[20.236885] (-) TimerEvent: {}
+[20.337865] (-) TimerEvent: {}
+[20.427781] (rusty_racer_control) StdoutLine: {'line': b'[100%] Built target control_node\n'}
+[20.438880] (-) TimerEvent: {}
+[20.451353] (rusty_racer_control) CommandEnded: {'returncode': 0}
+[20.454502] (rusty_racer_control) JobProgress: {'identifier': 'rusty_racer_control', 'progress': 'install'}
+[20.480843] (rusty_racer_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/root/AF/build/rusty_racer_control'], 'cwd': '/root/AF/build/rusty_racer_control', 'env': OrderedDict([('HOSTNAME', '78e23ee94324'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/root/AF/install/rusty_racer_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/root'), ('OLDPWD', '/root/AF'), ('ROS_PYTHON_VERSION', '3'), ('COLCON_PREFIX_PATH', '/root/AF/install'), ('ROS_DISTRO', 'humble'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin'), ('LANG', 'C.UTF-8'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/opt/ros/humble'), ('PWD', '/root/AF/build/rusty_racer_control'), ('LC_ALL', 'C.UTF-8'), ('PYTHONPATH', '/root/AF/install/rusty_racer_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/opt/ros/humble')]), 'shell': False}
+[20.498269] (rusty_racer_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.500650] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node\n'}
+[20.539865] (-) TimerEvent: {}
+[20.640838] (-) TimerEvent: {}
+[20.658090] (rusty_racer_control) StdoutLine: {'line': b'-- Set runtime path of "/root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node" to ""\n'}
+[20.658691] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include\n'}
+[20.660865] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/.DS_Store\n'}
+[20.667099] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control\n'}
+[20.670227] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/control_node.h\n'}
+[20.674401] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/.DS_Store\n'}
+[20.680990] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/laengsfuehrung_controller.h\n'}
+[20.686182] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/motor_mapping.h\n'}
+[20.691073] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/lateral_controller.h\n'}
+[20.695767] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/include/rusty_racer_control/common.h\n'}
+[20.702712] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/package_run_dependencies/rusty_racer_control\n'}
+[20.708494] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/parent_prefix_path/rusty_racer_control\n'}
+[20.715934] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.sh\n'}
+[20.720405] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.dsv\n'}
+[20.725655] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.sh\n'}
+[20.731024] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.dsv\n'}
+[20.737151] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.bash\n'}
+[20.741910] (-) TimerEvent: {}
+[20.742799] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.sh\n'}
+[20.752980] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.zsh\n'}
+[20.757961] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.dsv\n'}
+[20.764390] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.dsv\n'}
+[20.771655] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/packages/rusty_racer_control\n'}
+[20.778021] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig.cmake\n'}
+[20.784282] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig-version.cmake\n'}
+[20.790784] (rusty_racer_control) StdoutLine: {'line': b'-- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.xml\n'}
+[20.800321] (rusty_racer_control) CommandEnded: {'returncode': 0}
+[20.842921] (-) TimerEvent: {}
+[20.877533] (rusty_racer_control) JobEnded: {'identifier': 'rusty_racer_control', 'rc': 0}
+[20.881003] (-) EventReactorShutdown: {}

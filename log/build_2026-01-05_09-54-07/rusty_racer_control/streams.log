@@ -1,0 +1,35 @@
+[0.045s] Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/root/AF/install/rusty_racer_control:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+[0.437s] [35m[1mConsolidate compiler generated dependencies of target control_node[0m
+[0.553s] [ 50%] Built target gtest
+[0.554s] [ 50%] Built target gtest_main
+[0.687s] [ 75%] Built target rusty_racer_control_test
+[1.045s] [100%] Built target control_node
+[1.078s] Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/root/AF/install/rusty_racer_control:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/rusty_racer_control -- -j8 -l8
+[1.104s] Invoking command in '/root/AF/build/rusty_racer_control': CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/root/AF/install/rusty_racer_control:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/rusty_racer_control
+[1.126s] -- Install configuration: ""
+[1.127s] -- Up-to-date: /root/AF/install/rusty_racer_control/lib/rusty_racer_control/control_node
+[1.129s] -- Up-to-date: /root/AF/install/rusty_racer_control/include
+[1.131s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/.DS_Store
+[1.136s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control
+[1.138s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/control_node.h
+[1.140s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/.DS_Store
+[1.144s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/laengsfuehrung_controller.h
+[1.145s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/motor_mapping.h
+[1.155s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/lateral_controller.h
+[1.156s] -- Up-to-date: /root/AF/install/rusty_racer_control/include/rusty_racer_control/common.h
+[1.161s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/package_run_dependencies/rusty_racer_control
+[1.163s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/parent_prefix_path/rusty_racer_control
+[1.165s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.sh
+[1.166s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/ament_prefix_path.dsv
+[1.168s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.sh
+[1.170s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/environment/path.dsv
+[1.172s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.bash
+[1.174s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.sh
+[1.175s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.zsh
+[1.176s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/local_setup.dsv
+[1.178s] -- Installing: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.dsv
+[1.187s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/ament_index/resource_index/packages/rusty_racer_control
+[1.189s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig.cmake
+[1.190s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/cmake/rusty_racer_controlConfig-version.cmake
+[1.192s] -- Up-to-date: /root/AF/install/rusty_racer_control/share/rusty_racer_control/package.xml
+[1.198s] Invoked command in '/root/AF/build/rusty_racer_control' returned '0': CMAKE_PREFIX_PATH=/root/AF/install/rusty_racer_interfaces:/root/AF/install/simulation_pkg:/root/AF/install/rusty_racer_control:/opt/ros/humble /usr/bin/cmake --install /root/AF/build/rusty_racer_control

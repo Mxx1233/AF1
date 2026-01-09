@@ -1,0 +1,40 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from rusty_racer_interfaces/msg/LaneDeviation.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module rusty_racer_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "车道偏差信息" "\n"
+      "从 lane_detection_node 发布给 controller_node")
+    struct LaneDeviation {
+      @verbatim (language="comment", text=
+        "标准消息头（包含时间戳和坐标系ID）")
+      std_msgs::msg::Header header;
+
+      @verbatim (language="comment", text=
+        "横向偏差(米)" "\n"
+        "描述：车辆参考点相对于车道中心的横向位移" "\n"
+        "正值 = 车辆在车道中心右侧" "\n"
+        "负值 = 车辆在车道中心左侧")
+      float lateral_error;
+
+      @verbatim (language="comment", text=
+        "航向偏差(弧度)" "\n"
+        "描述：车辆朝向与车道切线方向的夹角" "\n"
+        "正值 = 车辆朝向指向车道右侧" "\n"
+        "负值 = 车辆朝向指向车道左侧")
+      float heading_error;
+
+      @verbatim (language="comment", text=
+        "车道曲率(1/米)" "\n"
+        "描述：当前车道的曲率" "\n"
+        "0 = 直线" "\n"
+        "正值 = 右转弯" "\n"
+        "负值 = 左转弯")
+      float curvature;
+    };
+  };
+};

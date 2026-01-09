@@ -60,8 +60,8 @@ ControlNode::ControlNode()
   const double l_h = 0.0;  // Sensor offset [m]
 
   // Lateral controller parameters
-  const double lat_kp = 1.5;
-  const double lat_kd = 0.3;
+  const double lat_kp = 0.8;
+  const double lat_kd = 0.2;
 
   // Initialize controllers
   lateral_controller_ =
@@ -75,6 +75,7 @@ ControlNode::ControlNode()
   pi_params.v_max = 2.9;
 
   pi_state_ = init_pi();
+  pi_params_ = pi_params;  
 
   // Target velocity and lateral offset
   v_ref_ = 0.8;     // Target velocity [m/s]

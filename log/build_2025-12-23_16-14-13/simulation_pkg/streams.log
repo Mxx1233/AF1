@@ -1,0 +1,19 @@
+[0.032s] Invoking command in '/root/AF/build/simulation_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/simulation_pkg -- -j8 -l8
+[0.197s] [35m[1mConsolidate compiler generated dependencies of target path_verifier_node[0m
+[0.220s] [35m[1mConsolidate compiler generated dependencies of target fake_vision_node[0m
+[0.250s] [35m[1mConsolidate compiler generated dependencies of target fake_uc_bridge[0m
+[0.251s] [35m[1mConsolidate compiler generated dependencies of target vehicle_simulator_node[0m
+[0.259s] [35m[1mConsolidate compiler generated dependencies of target path_generator_node[0m
+[0.787s] [ 30%] [32mBuilding CXX object CMakeFiles/fake_vision_node.dir/src/fake_vision_node.cpp.o[0m
+[0.788s] [ 30%] Built target path_verifier_node
+[0.798s] [ 50%] Built target fake_uc_bridge
+[0.809s] [ 80%] Built target vehicle_simulator_node
+[0.812s] [ 90%] Built target path_generator_node
+[1.135s] [01m[K/root/AF/src/simulation_pkg/src/fake_vision_node.cpp:2:10:[m[K [01;31m[Kfatal error: [m[Knav_msgs/msg/path.hpp: No such file or directory
+[1.136s]     2 | #include [01;31m[K<nav_msgs/msg/path.hpp>[m[K
+[1.138s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[1.138s] compilation terminated.
+[1.140s] gmake[2]: *** [CMakeFiles/fake_vision_node.dir/build.make:76: CMakeFiles/fake_vision_node.dir/src/fake_vision_node.cpp.o] Error 1
+[1.141s] gmake[1]: *** [CMakeFiles/Makefile2:171: CMakeFiles/fake_vision_node.dir/all] Error 2
+[1.142s] gmake: *** [Makefile:146: all] Error 2
+[1.142s] Invoked command in '/root/AF/build/simulation_pkg' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /root/AF/build/simulation_pkg -- -j8 -l8
